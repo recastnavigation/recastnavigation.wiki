@@ -1,7 +1,7 @@
 Release Notes
 =============
 
-/Note: there has been no numbered releases after 1.4/
+_Note: there has been no numbered releases after 1.4_
 
 ## Recast 1.4
 Released August 24th, 2009
