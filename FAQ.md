@@ -6,3 +6,5 @@ No.
 No.
 ### Which are RecastDemo dependancies ?
 Mainly SDL 
+### How is recast allocating memory ?
+Recast is using a central allocation function called rcAlloc(). The default implementation is using rcAllocDefault which is using malloc. Using a different memory allocator is consequently easy. 
