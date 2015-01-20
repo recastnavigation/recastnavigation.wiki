@@ -5,7 +5,7 @@ No.
 ### Is Recast using C++ exceptions ?
 No.
 ### Which are RecastDemo dependancies ?
-Mainly SDL and openGL
+Mainly SDL 1.2 and openGL
 ### How is recast allocating memory ?
 Recast is using a central allocation function called rcAlloc(). The default implementation is using rcAllocDefault which is using malloc. Using a different memory allocator is consequently easy. 
 ### Is Recast doing any log ?
