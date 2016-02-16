@@ -1,7 +1,10 @@
 Release Notes
 =============
 
-_Note: there has been no numbered releases after 1.4_
+## Recast 1.5.0 and later
+Releases after January 24th, 2016
+
+Future releases will be tracked using the [GitHub Release](https://github.com/recastnavigation/recastnavigation/releases) page.
 
 ## Recast 1.4
 Released August 24th, 2009
